@@ -15,7 +15,7 @@ Ball screw spindles convert rotational into linear motion in CNC machines and ot
 <p align="center">
   <img src="assets/plots/example_of_dataset.png" width="480" alt="Example spindle images — normal vs. pitting"/>
   <br/>
-  <em>Camera images of ball screw spindles: intact surface (top) vs. pitting damage (bottom)</em>
+  <em>Camera images of ball screw spindles: intact surface (a) vs. pitting damage (b)</em>
 </p>
 
 The goal was to detect pitting from camera images alone — no vibration sensors, no GPU, running directly on a **Raspberry Pi 5** (2 GB RAM, CPU only). This required both high classification accuracy and low inference latency, which made it a good testbed for comparing lightweight architectures in a constrained environment.
